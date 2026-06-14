@@ -1,0 +1,54 @@
+[
+    {
+        "user_id": 1,
+        "name": "Alex",
+        "email": "alex@gmail.com",
+        "projects": [
+            {
+                "project_id": 1,
+                "title": "CLI Tool",
+                "description": "Build system",
+                "due_date": "2026-08-01",
+                "tasks": [
+                    {
+                        "task_id": 1,
+                        "title": "Build CLI structure",
+                        "assigned_to": "Alex",
+                        "status": "Completed"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "user_id": 1,
+        "name": "Alex",
+        "email": "alex@gmail.com"
+    },
+    {
+        "user_id": 1,
+        "name": "Jane",
+        "email": "jane@gmail.com"
+    },
+    {
+        "user_id": 1,
+        "name": "Test",
+        "email": "test@gmail.com",
+        "projects": [
+            {
+                "project_id": 1,
+                "title": "Demo",
+                "description": "Test project",
+                "due_date": "2026-01-01",
+                "tasks": [
+                    {
+                        "task_id": 1,
+                        "title": "Task 1",
+                        "assigned_to": "Test",
+                        "status": "Completed"
+                    }
+                ]
+            }
+        ]
+    }
+]
